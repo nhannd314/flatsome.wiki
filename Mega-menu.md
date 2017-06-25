@@ -5,10 +5,8 @@ Mình chưa có thời gian để tách code plugin này add vào theme luôn, c
 Phần edit trong theme mọi người xem ở Git
 Phần CSS và JS cho Mega menu mình viết trong Customize của theme cho tiện chỉnh sửa.
 1. CSS:
-`#wide-nav > .flex-row > .flex-left`
 
-
-/** mega menu */
+`/** mega menu */
 
 #wide-nav > .flex-row > .flex-left {
     width: 25%;
@@ -136,7 +134,7 @@ max-width: 49%;max-height: 330px;
 #mega_menu ul.sub-menu > li > .menu-image > img { width: 100% }
 #mega_menu ul.sub-menu > li:hover > .menu-image {
     display: block
-}
+}`
 
 2. JS:
 <script>
